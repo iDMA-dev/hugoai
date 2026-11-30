@@ -1,4 +1,4 @@
-# Hugo AI Suite v6.3.91 - Hướng Dẫn Cài Đặt & Sử Dụng Từng Bước (Step-by-Step Guide)
+# Hugo AI Suite v6.3.92 - Hướng Dẫn Cài Đặt & Sử Dụng Từng Bước (Step-by-Step Guide)
 > **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)  
 > **Chuyên mục:** AI AIM, Auto Recoil & Hỗ Trợ PUBG Chuyên Nghiệp
 
@@ -9,7 +9,7 @@
    - **Hệ điều hành:** Windows 10 / Windows 11 (64-bit), máy tính có kết nối Internet ổn định.
    - **Zero Dependency:** Ứng dụng đã đóng gói sẵn toàn bộ thư viện `.NET 8` và lõi AI, mở lên chạy ngay không cần cài thêm phần mềm phụ.
 2. **Giải nén phần mềm:**
-   - Tải gói **`HugoAI_v6.3.91.zip`** và giải nén ra một thư mục riêng (ví dụ: `Desktop\HugoAI`). **Không chạy trực tiếp bên trong file nén `.zip`.**
+   - Tải gói **`HugoAI_v6.3.92.zip`** và giải nén ra một thư mục riêng (ví dụ: `Desktop\HugoAI`). **Không chạy trực tiếp bên trong file nén `.zip`.**
 3. **Cắm thiết bị phần cứng Hugo Device (BẮT BUỘC):**
    - Cắm thiết bị **Hugo Device** vào cổng USB máy tính **trước khi mở ứng dụng**.
    - Hệ thống tự động quét và nhận diện cổng USB COM tương thích (Auto COM Detection), điều khiển chuột 100% qua phần cứng cách ly độc lập, **0% can thiep bộ nhớ game**.
@@ -89,6 +89,9 @@ Khi vào trận, bạn chỉ cần mở balo (**Phím Tab**) để AI tự độ
 3. **Custom Recoil:** Khi **ON** cho phép lưu lực ghim riêng cho từng súng trên máy cá nhân; bấm **RESET CUSTOM** nếu muốn trả ngay về thông số chuẩn mặc định từ Cloud.
 4. **Human Jitter:** Mô phỏng dao động vi mô tự nhiên của tay người thật.
 5. **Smart Auto Loot (Caps Lock) & Prone Macro (Phím V):** Hỗ trợ nhặt đồ siêu tốc và nằm bắn Drop Shot (Mặc định: OFF).
+6. **Tâm Ảo Thông Minh (Virtual Crosshair - In-Match Smart Overlay):**
+   - Hỗ trợ **6 kiểu tâm chuẩn FPS** (`+ Cross`, `Dot`, `+ Dot`, `Circle`, `Holo`, `T-Shape`), tùy chỉnh **độ lớn (`2 - 40 px`)**, **dịch vị trí `Off X / Off Y` (`-50` đến `+50 px` từng pixel)**, **5 màu sắc nổi bật** kèm khung xem trước trực tiếp 1:1.
+   - **Tự động nhận diện thông minh:** Chỉ xuất hiện khi đang trong trận đấu 3D, tự động **ẩn tức thì (`0ms`)** khi mở Balo, mở Bản đồ, đang nhắm (**ADS** — hỗ trợ tùy chọn cả **HOLD** mặc định và **CLICK** Toggle ADS) hoặc đang bắn, đồng thời tàng hình 100% trước AI Vision & OBS Stream.
 
 ### 6.2. Các Thông Số Trong Hugo AI (AI Aim Assist & Target Tracking)
 1. **Sticky Aim & Sticky Aim Threshold (`0 - 100 px`, Khuyên dùng `40 - 60 px`):**
