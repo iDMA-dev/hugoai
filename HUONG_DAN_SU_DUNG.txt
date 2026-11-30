@@ -1,11 +1,11 @@
 ﻿--------------------------------------------------------------------------------
- HUGO AI SUITE v6.3.91 - HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG TỪNG BƯỚC (QUICK START)
+ HUGO AI SUITE v6.3.92 - HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG TỪNG BƯỚC (QUICK START)
  DEV by Hugo (telegram: @Hugo997911)
 --------------------------------------------------------------------------------
 
 BƯỚC 1: TẢI VỀ, GIẢI NÉN & CẮM THIẾT BỊ USB HUGO DEVICE
    - Hệ điều hành: Windows 10 / Windows 11 (64-bit), có kết nối Internet.
-   - Giải nén file HugoAI_v6.3.91.zip ra thư mục riêng (ví dụ Desktop\HugoAI).
+   - Giải nén file HugoAI_v6.3.92.zip ra thư mục riêng (ví dụ Desktop\HugoAI).
    - BẮT BUỘC: Cắm thiết bị Hugo Device vào cổng USB máy tính trước khi mở App.
 
 BƯỚC 2: CHẠY CẤP QUYỀN WINDOWS DEFENDER
@@ -51,6 +51,9 @@ BƯỚC 6: HƯỚNG DẪN CHỈNH NHANH THÔNG SỐ RECOIL & AI
    - Mouse Sensitivity: Tốc độ bám mục tiêu (0.15 - 0.40: êm mượt; 0.70 - 0.90: bám nhanh).
    - Y Offset: Kéo sang TRÁI (số âm) -> bắn lên ĐẦU; Kéo sang PHẢI (số dương) -> NGỰC/THÂN.
    - X Offset: Kéo sang TRÁI (số âm) -> lệch TRÁI; Kéo sang PHẢI (số dương) -> lệch PHẢI.
+   - Tâm Ảo (Virtual Crosshair - thẻ Recoil Engine): Tùy chỉnh 6 kiểu tâm, độ lớn (2-40px),
+     dịch tâm Off X / Off Y (+/-50px), 5 màu sắc và chế độ nhắm ADS (HOLD mặc định / CLICK).
+     Tự động chỉ hiện khi trong trận, tự ẩn tức thì khi mở Balo, đang nhắm hoặc đang bắn.
 
 BƯỚC 7: CHỌN CÔNG NGHỆ GPU (DIRECTML vs NVIDIA CUDA) & BẢNG ĐIỂM NGỌT (SWEET SPOT)
    - PUBG để DirectX 11 / DirectX 11 Enhanced + Borderless là mượt nhất (0% xung đột với AI).
