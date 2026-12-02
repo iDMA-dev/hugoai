@@ -1,14 +1,18 @@
 ﻿--------------------------------------------------------------------------------
  HUGO AI SUITE - NHẬT KÝ CẬP NHẬT (CHANGELOG)
- Phiên bản: v6.4.1
+ Phiên bản: v6.4.2
  DEV by Hugo (telegram: @Hugo997911)
 --------------------------------------------------------------------------------
 
-## [v6.4.1] - 2026-12-02
-### 1. Đồng Bộ Nền Tảng All-In, Khởi Động Tức Thì & Giao Diện Recoil Tinh Gọn
-- **Khởi động tức thì & tối ưu kết nối Cloud siêu nhanh:** Ưu tiên cụm máy chủ `hugoai.idma.dev`, nhớ máy chủ phản hồi tốt nhất trong phiên và tách xác thực bản quyền sang luồng nền để loại bỏ hoàn toàn độ trễ khi bật ứng dụng.
-- **Sửa triệt để lỗi chớp cảnh báo độ phân giải khi vừa bật app:** Đồng bộ trạng thái sẵn sàng của hệ thống nhận diện Vision trước khi hiển thị cảnh báo, đồng thời thiết kế lại thanh thông báo độ phân giải 1 dòng siêu gọn, không che khuất nút **`+ VIP KEY`** và các công cụ chính.
-- **Chuẩn hóa kiến trúc lõi & Tâm Ảo Thông Minh (Virtual Crosshair):** Hợp nhất mã nguồn quản lý bản quyền, tối ưu bảo mật chữ ký số **Authenticode + RSA-2048** và bảo vệ toàn vẹn 5 lớp khi cập nhật tự động.
+## [v6.4.2] - 2026-12-02
+### 1. Tối Ưu Toàn Diện FPS, CPU, RAM & Mượt Game Tuyệt Đối (Zero Stutter)
+- **Khôi phục toàn vẹn hiệu năng GPU & Direct Flip (MPO) trong game:** Dừng hoàn toàn vòng xoay nền WPF khi đã mở app xong (loại bỏ tiêu thụ 60Hz GPU ngầm) và thu gọn cửa sổ vòng FOV bám sát đúng kích thước vòng thay vì chiếm toàn màn hình, giúp Windows DWM giữ nguyên chế độ tối ưu khung hình cho PUBG.
+- **Tối ưu CPU & RAM cho bộ máy Recoil Engine & AI Aim:**
+  - Chuyển bộ định thời ghim tâm từ vòng lặp chiếm CPU sang **Win32 High-Resolution Waitable Timer** (`0%` CPU spin), tắt OpenCL ảo & giới hạn đúng 1 luồng OpenCV (tiết kiệm ngay `100 - 250 MB` RAM/VRAM và triệt tiêu nghẽn luồng khi quét Balo/tư thế).
+  - Khắc phục rò rỉ tài nguyên DXGI COM, bỏ bộ đệm thừa, giảm tần suất cập nhật lớp phủ xuống mức mượt tối ưu (`<= 30Hz`), thay thế quét tiến trình nặng bằng `CreateToolhelp32Snapshot` nhẹ gấp nhiều lần và bỏ qua xung chuột `(0, 0)` không cần thiết.
+### 2. Nâng Cấp Bảo Mật Toàn Hệ Thống & Sửa Lỗi Cập Nhật Tự Động
+- **Sửa triệt để cơ chế Cập Nhật Tự Động (Auto-Update) & Tập tin cấp quyền `.bat`:** Vá hoàn toàn lỗi trích xuất/nối chuỗi PowerShell trong trình tự cập nhật, bổ sung đối chiếu mã băm **SHA-256 + Thumbprint** chứng thư số ghim cứng kèm HTTPS chuẩn (bỏ `curl -k`) và chống trỏ liên kết (reparse-point / path traversal).
+- **Khóa cứng bản quyền Online RSA-2048 & Bảo vệ Fail-Closed:** Ngừng hoàn toàn cơ chế key offline cũ, áp dụng xác thực 100% **Key Online RSA-2048** tách biệt tuyệt đối giữa `Suite` và `Basic`, chống tấn công lặp phiên đăng nhập và đồng bộ danh sách máy chủ Cloud chính thức (HTTPS allowlist).
 
 --------------------------------------------------------------------------------
  DEV by Hugo (telegram: @Hugo997911)
