@@ -1,11 +1,11 @@
 ﻿--------------------------------------------------------------------------------
- HUGO AI SUITE v6.4.1 - HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG TỪNG BƯỚC (QUICK START)
+ HUGO AI SUITE v6.4.2 - HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG TỪNG BƯỚC (QUICK START)
  DEV by Hugo (telegram: @Hugo997911)
 --------------------------------------------------------------------------------
 
 BƯỚC 1: TẢI VỀ, GIẢI NÉN & CẮM THIẾT BỊ USB HUGO DEVICE
    - Hệ điều hành: Windows 10 / Windows 11 (64-bit), có kết nối Internet.
-   - Giải nén file HugoAI_v6.4.1.zip ra thư mục riêng (ví dụ Desktop\HugoAI).
+   - Giải nén file HugoAI_v6.4.2.zip ra thư mục riêng (ví dụ Desktop\HugoAI).
    - BẮT BUỘC: Cắm thiết bị Hugo Device vào cổng USB máy tính trước khi mở App.
 
 BƯỚC 2: CHẠY CẤP QUYỀN WINDOWS DEFENDER
