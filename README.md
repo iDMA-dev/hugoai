@@ -1,6 +1,6 @@
 # Hugo AI Suite v6.4.4 - Hướng Dẫn Cài Đặt & Sử Dụng Từng Bước (Step-by-Step Guide)
 > **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)  
-> **Chuyên mục:** AI AIM, Auto Recoil & Hỗ Trợ PUBG Chuyên Nghiệp
+> **Chuyên mục:** AI AIM, Auto Recoil & Hỗ Trợ Game FPS Chuyên Nghiệp
 
 ---
 
@@ -12,7 +12,7 @@
    - Tải gói **`HugoAI_v6.4.4.zip`** và giải nén ra một thư mục riêng (ví dụ: `Desktop\HugoAI`). **Không chạy trực tiếp bên trong file nén `.zip`.**
 3. **Cắm thiết bị phần cứng Hugo Device (BẮT BUỘC):**
    - Cắm thiết bị **Hugo Device** vào cổng USB máy tính **trước khi mở ứng dụng**.
-   - Hệ thống tự động quét và nhận diện cổng USB COM tương thích (Auto COM Detection), điều khiển chuột 100% qua phần cứng cách ly độc lập, **0% can thiep bộ nhớ game**.
+   - Hệ thống tự động quét và nhận diện cổng USB COM tương thích (Auto COM Detection), điều khiển chuột 100% qua phần cứng cách ly độc lập, **0% can thiệp bộ nhớ game**.
    - **Liên hệ mua thiết bị Hugo Device:** Chi phí từ **499k - 2.999k** (đã bao gồm bản quyền sử dụng) qua Telegram: [@Hugo997911](https://t.me/Hugo997911).
 
 ---
@@ -36,8 +36,8 @@
 
 ---
 
-## BƯỚC 4: Mở Game PUBG & Cài Đặt Chuẩn Trong Game (BẮT BUỘC)
-Để AI Vision nhận diện chuẩn xác 100% vũ khí/phụ kiện và quỹ đạo ghim tâm khớp tuyệt đối, bạn **bắt buộc** thiết lập trong game PUBG như sau:
+## BƯỚC 4: Mở Game & Cài Đặt Chuẩn Trong Game (BẮT BUỘC)
+Để AI Vision nhận diện chuẩn xác 100% vũ khí/phụ kiện và quỹ đạo ghim tâm khớp tuyệt đối, bạn **bắt buộc** thiết lập trong game như sau:
 
 ### 4.1. Ngôn Ngữ Game & Chế Độ Màn Hình
 - **Ngôn ngữ trong game (Language):** Chuyển sang **TIẾNG ANH (ENGLISH)** (`Settings -> Gameplay -> Language -> Language Selection -> English`).
@@ -123,44 +123,44 @@ Khi vào trận, bạn chỉ cần mở balo (**Phím Tab**) để AI tự độ
 ### 7.1. Hướng Dẫn Chọn Chế Độ Tăng Tốc GPU (`Aim Assist` -> Thanh GPU Engine trên cùng)
 - **DirectML (Mặc định - Chạy ngay 0MB tải thêm):** Tương thích 100% mọi dòng card **AMD Radeon**, **Intel Arc** và **NVIDIA**. Hệ thống tự động quét và khóa cứng vào Card đồ họa rời (không bao giờ chạy nhầm trên card onboard iGPU).
 - **NVIDIA CUDA / Tensor Core Boost (Tùy chọn cài 1 lần duy nhất):** Dành riêng cho card **NVIDIA từ GTX 1650 / RTX 20-30-40-50 series trở lên**. Bấm nút **`CAI DAT CUDA BOOST`** ngay trên đầu thẻ `Aim Assist` để App tự tải ngầm bộ thư viện chính hãng Microsoft & NVIDIA (chỉ cài 1 lần duy nhất, giữ nguyên vĩnh viễn qua mọi bản cập nhật `HugoAI` về sau).
-- **Cơ chế Auto-Guard bảo vệ Card đời cũ tự động:** Hệ thống tự nhận diện dung lượng VRAM (`4GB / 6GB / 8GB+`) để giới hạn bộ nhớ đệm và trần FPS an toàn, đảm bảo không bao giờ tràn VRAM hay gây giật lag PUBG.
-- **Không xung đột DirectX trong game:** Việc để PUBG ở **`DirectX 11` hoặc `DirectX 11 Enhanced` + `Borderless`** là thiết lập mượt nhất và hoạt động độc lập 100%, không hề xung đột với `DirectML (DX12)` hay `NVIDIA CUDA` của HugoAI.
+- **Cơ chế Auto-Guard bảo vệ Card đời cũ tự động:** Hệ thống tự nhận diện dung lượng VRAM (`4GB / 6GB / 8GB+`) để giới hạn bộ nhớ đệm và trần FPS an toàn, đảm bảo không bao giờ tràn VRAM hay gây giật lag game.
+- **Không xung đột DirectX trong game:** Việc để game ở **`DirectX 11` hoặc `DirectX 11 Enhanced` + `Borderless`** là thiết lập mượt nhất và hoạt động độc lập 100%, không hề xung đột với `DirectML (DX12)` hay `NVIDIA CUDA` của HugoAI.
 
 ### 7.2. Bảng Thông Số "Điểm Ngọt" (Sweet Spot) Tối Ưu Theo Hãng Card & Cấu Hình
-> **Nguyên tắc vàng:** `Max AI FPS` (trong *Aim Assist -> Advanced Expert Settings*) nên đặt bằng khoảng **70% - 85% FPS trung bình của PUBG** trong giao tranh (không cần đặt cao hơn FPS thực tế của game).
+> **Nguyên tắc vàng:** `Max AI FPS` (trong *Aim Assist -> Advanced Expert Settings*) nên đặt bằng khoảng **70% - 85% FPS trung bình trong game** khi giao tranh (không cần đặt cao hơn FPS thực tế của game).
 
 | Hãng Card & Cấu Hình GPU | Nên Chọn Engine Nào? | Mức `Max AI FPS` Tối Ưu | Ghi Chú & Lý Do Thực Chiến |
 | :--- | :---: | :---: | :--- |
-| **AMD Radeon (4GB VRAM)**<br>*(RX 570, RX 580 4GB, RX 6500 XT)* | **DirectML** *(Chuẩn số 1 cho AMD)* | **`60 FPS`** *(Mặc định)* | Nhẹ card, giữ ổn định khung hình PUBG, không lo tràn VRAM. |
+| **AMD Radeon (4GB VRAM)**<br>*(RX 570, RX 580 4GB, RX 6500 XT)* | **DirectML** *(Chuẩn số 1 cho AMD)* | **`60 FPS`** *(Mặc định)* | Nhẹ card, giữ ổn định khung hình game, không lo tràn VRAM. |
 | **AMD Radeon (8GB - 16GB+ VRAM)**<br>*(RX 580 8G, RX 6600/6700 XT, RX 7600/7800 XT)* | **DirectML** *(Chuẩn số 1 cho AMD)* | **`85 - 105 FPS`** | Kiến trúc RDNA của AMD tối ưu cực mạnh cho DirectML trên Windows, bám tâm rất mượt. |
 | **Intel Arc GPU**<br>*(Arc A380, A580, A750, A770, B580)* | **DirectML** | **`60 - 85 FPS`** | Tương thích native tốt nhất cho dòng card Intel Arc. |
 | **NVIDIA Đời Cũ GTX 10-Series**<br>*(GTX 1050 Ti, GTX 1060, GTX 1070, GTX 1080)* | **DirectML** *(Auto Eco Guard)* | **`60 FPS`** | Dòng 10-series không có nhân Tensor Core; dùng DirectML nhẹ máy và ổn định nhất. |
-| **NVIDIA 4GB VRAM (Turing / RTX Laptop)**<br>*(GTX 1650 4GB, RTX 2050 / RTX 3050 4GB)* | **DirectML** hoặc **NVIDIA CUDA** *(Eco 4GB)* | **`60 FPS`** | Auto-Guard tự bóp trần VRAM 320MB & <= 65 FPS để nhường VRAM cho PUBG. |
+| **NVIDIA 4GB VRAM (Turing / RTX Laptop)**<br>*(GTX 1650 4GB, RTX 2050 / RTX 3050 4GB)* | **DirectML** hoặc **NVIDIA CUDA** *(Eco 4GB)* | **`60 FPS`** | Auto-Guard tự bóp trần VRAM 320MB & <= 65 FPS để nhường VRAM cho game. |
 | **NVIDIA 6GB VRAM Tầm Trung**<br>*(GTX 1660 Super/Ti, RTX 2060 6GB, RTX 3060 Laptop 6GB)* | **NVIDIA CUDA Boost** *(Khuyên dùng)* | **`80 - 90 FPS`** | Giảm độ trễ bám mục tiêu ~35% so với DirectML mà vẫn giữ an toàn VRAM 6GB. |
 | **NVIDIA RTX 8GB - 24GB+ Đời Mới**<br>*(RTX 3060 12G, RTX 3070, RTX 4060/4070, **RTX 5060 Ti / 5070 / 5080**)* | **NVIDIA CUDA Boost** *(Tối ưu nhất)* | **`105 - 120 FPS`** | **Điểm ngọt đỉnh cao!** Phát huy 100% nhân Tensor Core + CUDA Graph (~1.4 - 2.2ms/frame), sấy xe và mục tiêu di chuyển ngang cực dính trên màn 144Hz - 240Hz. |
 
-### 7.3. Tối Ưu NVIDIA App & Windows Graphics Cho `HugoAI` và `PUBG` (Thay Thế NVIDIA Control Panel Cũ)
-> Do **NVIDIA Control Panel** cũ đã ngừng phát triển và chuyển hẳn sang **NVIDIA App**, bạn thực hiện 2 bước sau cho cả **2 ứng dụng: `HugoAI.exe` và `PUBG (TslGame.exe)`** để bung 100% hiệu năng GPU và triệt tiêu hoàn toàn hiện tượng tụt xung / giật khung hình:
+### 7.3. Tối Ưu NVIDIA App & Windows Graphics Cho `HugoAI` và Game (Thay Thế NVIDIA Control Panel Cũ)
+> Do **NVIDIA Control Panel** cũ đã ngừng phát triển và chuyển hẳn sang **NVIDIA App**, bạn thực hiện 2 bước sau cho cả **2 ứng dụng: `HugoAI.exe` và file chạy chính của game** để bung 100% hiệu năng GPU và triệt tiêu hoàn toàn hiện tượng tụt xung / giật khung hình:
 
 #### Bước 1: Thêm ứng dụng & bật Max Performance trong NVIDIA App
 1. Mở **NVIDIA App** -> chọn mục **Graphics** (thanh bên trái) -> chuyển sang tab **Program Settings**.
 2. Bấm biểu tượng dấu 3 chấm dọc **`⋮`** (cạnh nút làm mới / thanh lọc) -> chọn **Add a program** -> lần lượt trỏ tới và thêm cả 2 file:
    - **`HugoAI.exe`** *(nằm trong thư mục giải nén `HugoAI` của bạn)*.
-   - **`TslGame.exe`** *(file chạy chính của PUBG tại `...\Steam\steamapps\common\PUBG\TslGame\Binaries\Win64\TslGame.exe`)*.
-3. Lần lượt chọn từng ứng dụng vừa thêm (`HugoAI.exe` và `TslGame.exe`), kéo xuống phần **Driver Settings** bên dưới và chỉnh các thông số sau:
+   - **File chạy chính của game** *(nằm trong thư mục `Binaries\Win64` của game trên máy bạn)*.
+3. Lần lượt chọn từng ứng dụng vừa thêm (`HugoAI.exe` và file chạy chính của game), kéo xuống phần **Driver Settings** bên dưới và chỉnh các thông số sau:
    - **Power Management Mode:** chọn **Prefer Maximum Performance** *(quan trọng nhất — giữ xung nhịp Card rời RTX/GTX luôn chạy tối đa ổn định, không tự hạ xung tiết kiệm điện gây trễ AI hoặc tụt FPS giao tranh)*.
    - **CUDA - GPUs:** chọn **All** *(hoặc tích chọn trực tiếp Card rời **NVIDIA GeForce RTX / GTX** của bạn)*.
    - **OpenGL Rendering GPU:** chọn đúng tên Card rời **NVIDIA GeForce RTX / GTX** của bạn.
    - **Texture Filtering - Quality:** chọn **High Performance** *(nếu cần tốc độ xử lý / FPS tối đa)* hoặc **High Quality** *(nếu cần độ nét hình ảnh tối đa)*.
    - *(Mẹo thêm: Nếu muốn bung tối đa giới hạn điện năng của cả card, vào mục **System -> Performance** ở thanh bên trái -> kéo thanh **Power Maximum (%)** lên mức cao nhất).*
 
-#### Bước 2: Ép Windows ưu tiên tối đa tài nguyên GPU cho `HugoAI` & `PUBG`
+#### Bước 2: Ép Windows ưu tiên tối đa tài nguyên GPU cho `HugoAI` & Game
 1. Nhấn tổ hợp phím **`Win + I`** mở **Settings -> System -> Display -> Graphics**.
-2. Bấm **Add desktop app** -> lần lượt chọn thêm cả 2 file **`HugoAI.exe`** và **`TslGame.exe`** (PUBG).
+2. Bấm **Add desktop app** -> lần lượt chọn thêm cả 2 file **`HugoAI.exe`** và **file chạy chính của game**.
 3. Bấm mũi tên mở rộng từng ứng dụng vừa thêm -> ở dòng **GPU preference**, chọn **High Performance (NVIDIA GeForce RTX / GTX...)**.
 
-#### Thiết Lập Bổ Trợ Trong Game PUBG & Liên Hệ Hỗ Trợ (Support)
-- **Thiết lập đồ họa trong PUBG:** Chọn **DirectX 11** hoặc **DirectX 11 Enhanced**; **Display Mode:** **Borderless**; **V-Sync:** **Disable**.
+#### Thiết Lập Bổ Trợ Trong Game & Liên Hệ Hỗ Trợ (Support)
+- **Thiết lập đồ họa trong game:** Chọn **DirectX 11** hoặc **DirectX 11 Enhanced**; **Display Mode:** **Borderless**; **V-Sync:** **Disable**.
 - **Thông tin liên hệ & Hỗ trợ chính thức:**
   - **Developer:** Hugo
   - **Telegram Support:** [@Hugo997911](https://t.me/Hugo997911)
