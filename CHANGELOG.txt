@@ -1,18 +1,14 @@
 ﻿--------------------------------------------------------------------------------
  HUGO AI SUITE - NHẬT KÝ CẬP NHẬT (CHANGELOG)
- Phiên bản: v6.4.4
+ Phiên bản: v6.4.5
  DEV by Hugo (telegram: @Hugo997911)
 --------------------------------------------------------------------------------
 
-## [v6.4.2] - 2026-12-02
-### 1. Tối Ưu Toàn Diện FPS, CPU, RAM & Mượt Game Tuyệt Đối (Zero Stutter)
-- **Khôi phục toàn vẹn hiệu năng GPU & Direct Flip (MPO) trong game:** Dừng hoàn toàn vòng xoay nền WPF khi đã mở app xong (loại bỏ tiêu thụ 60Hz GPU ngầm) và thu gọn cửa sổ vòng FOV bám sát đúng kích thước vòng thay vì chiếm toàn màn hình, giúp Windows DWM giữ nguyên chế độ tối ưu khung hình cho game.
-- **Tối ưu CPU & RAM cho bộ máy Recoil Engine & AI Aim:**
-  - Chuyển bộ định thời ghim tâm từ vòng lặp chiếm CPU sang **Win32 High-Resolution Waitable Timer** (`0%` CPU spin), tắt OpenCL ảo & giới hạn đúng 1 luồng OpenCV (tiết kiệm ngay `100 - 250 MB` RAM/VRAM và triệt tiêu nghẽn luồng khi quét Balo/tư thế).
-  - Khắc phục rò rỉ tài nguyên DXGI COM, bỏ bộ đệm thừa, giảm tần suất cập nhật lớp phủ xuống mức mượt tối ưu (`<= 30Hz`), thay thế quét tiến trình nặng bằng `CreateToolhelp32Snapshot` nhẹ gấp nhiều lần và bỏ qua xung chuột `(0, 0)` không cần thiết.
-### 2. Nâng Cấp Bảo Mật Toàn Hệ Thống & Sửa Lỗi Cập Nhật Tự Động
-- **Sửa triệt để cơ chế Cập Nhật Tự Động (Auto-Update) & Tập tin cấp quyền `.bat`:** Vá hoàn toàn lỗi trích xuất/nối chuỗi PowerShell trong trình tự cập nhật, bổ sung đối chiếu mã băm **SHA-256 + Thumbprint** chứng thư số ghim cứng kèm HTTPS chuẩn (bỏ `curl -k`) và chống trỏ liên kết (reparse-point / path traversal).
-- **Khóa cứng bản quyền Online RSA-2048 & Bảo vệ Fail-Closed:** Ngừng hoàn toàn cơ chế key offline cũ, áp dụng xác thực 100% **Key Online RSA-2048** tách biệt tuyệt đối giữa `Suite` và `Basic`, chống tấn công lặp phiên đăng nhập và đồng bộ danh sách máy chủ Cloud chính thức (HTTPS allowlist).
+## [v6.4.5] - 2026-12-04
+### 1. Hiển Thị Phiên Bản & Cập Nhật Tự Động Ngay Tại Bảng Nhập Key
+- **Hiển thị Version (`v6.4.5`) ngay trên bảng kích hoạt Key:** Góc trên bên phải bảng nhập Key nay hiển thị rõ phiên bản đang chạy giúp hỗ trợ kiểm tra nhanh qua ảnh chụp màn hình; bấm trực tiếp vào badge phiên bản để kiểm tra bản cập nhật mới bất cứ lúc nào.
+- **Nút CẬP NHẬT ngay tại màn hình nhập Key (`LicenseWindow`):** Tự động xuất hiện nút **`CAP NHAT V...`** / **`CAP NHAT BAT BUOC V...`** khi có phiên bản mới (tải, xác minh chữ ký **Authenticode + RSA-2048** và cập nhật tại chỗ ngay cả khi chưa kích hoạt Key thành công hoặc máy chủ Worker thay đổi nhờ cơ chế dự phòng xác minh trực tiếp từ GitHub Releases).
+- **Tăng cường bảo mật & độ ổn định khi cập nhật:** Siết chặt allowlist HTTPS GitHub chính thức cho liên kết tải dự phòng, chống path traversal khi nạp model AI, đồng bộ chính sách cập nhật theo thời gian thực giữa cửa sổ chính và bảng nhập Key, và làm sạch tài liệu hướng dẫn người dùng gọn gàng, trung lập.
 
 --------------------------------------------------------------------------------
  DEV by Hugo (telegram: @Hugo997911)
