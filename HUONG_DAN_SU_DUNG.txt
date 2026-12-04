@@ -19,10 +19,10 @@ BƯỚC 3: MỞ PHẦN MỀM (HugoAI.exe) & KÍCH HOẠT BẢN QUYỀN
    - Tại màn hình chờ hoặc thẻ License, dán mã Online Key nhận từ Admin (@Hugo997911)
      và bấm Kích hoạt để vào ứng dụng ngay.
 
-BƯỚC 4: MỞ GAME PUBG & CÀI ĐẶT CHUẨN TRONG GAME (BẮT BUỘC)
+BƯỚC 4: MỞ GAME & CÀI ĐẶT CHUẨN TRONG GAME (BẮT BUỘC)
    - Ngôn ngữ Game (Language): Chuyển sang TIẾNG ANH (ENGLISH).
    - Display Mode: Borderless hoặc Windowed (Tuyệt đối không dùng Fullscreen).
-   - Thông số Chuột chuẩn trong PUBG (Settings -> Controls -> Main):
+   - Thông số Chuột chuẩn trong game (Settings -> Controls -> Main):
      + Invert Mouse: Disable
      + General Sensitivity: 30
      + Vertical Sensitivity Multiplier: 1 (hoặc 1.0)
@@ -56,7 +56,7 @@ BƯỚC 6: HƯỚNG DẪN CHỈNH NHANH THÔNG SỐ RECOIL & AI
      Tự động chỉ hiện khi trong trận, tự ẩn tức thì khi mở Balo, đang nhắm hoặc đang bắn.
 
 BƯỚC 7: CHỌN CÔNG NGHỆ GPU (DIRECTML vs NVIDIA CUDA) & BẢNG ĐIỂM NGỌT (SWEET SPOT)
-   - PUBG để DirectX 11 / DirectX 11 Enhanced + Borderless là mượt nhất (0% xung đột với AI).
+   - Trong game để DirectX 11 / DirectX 11 Enhanced + Borderless là mượt nhất (0% xung đột với AI).
    - Bảng khuyến nghị chọn Engine & Max AI FPS (Aim Assist -> Advanced Expert Settings):
      + Card AMD Radeon 4GB (RX 570/580 4G)        -> Chọn: DirectML         | Max AI FPS: 60 FPS
      + Card AMD Radeon 8GB+ (RX 6600/6700/7800)   -> Chọn: DirectML         | Max AI FPS: 85 - 105 FPS
@@ -66,12 +66,12 @@ BƯỚC 7: CHỌN CÔNG NGHỆ GPU (DIRECTML vs NVIDIA CUDA) & BẢNG ĐIỂM NG
      + Card NVIDIA 6GB (GTX 1660S / RTX 2060 6G)  -> Chọn: NVIDIA CUDA      | Max AI FPS: 80 - 90 FPS
      + Card NVIDIA RTX 8GB+ (RTX 3060/4060/5060+) -> Chọn: NVIDIA CUDA      | Max AI FPS: 105 - 120 FPS
 
-BƯỚC 8: TỐI ƯU NVIDIA APP & WINDOWS GRAPHICS CHO HUGOAI VÀ PUBG (THAY NVIDIA CONTROL PANEL CŨ)
+BƯỚC 8: TỐI ƯU NVIDIA APP & WINDOWS GRAPHICS CHO HUGOAI VÀ GAME (THAY NVIDIA CONTROL PANEL CŨ)
    * Bước 8.1 - Thêm ứng dụng & bật Max Performance trong NVIDIA App:
      1. Mở NVIDIA App -> chọn mục Graphics (thanh bên trái) -> chuyển sang tab Program Settings.
      2. Bấm biểu tượng dấu 3 chấm dọc (⋮) -> chọn Add a program -> lần lượt trỏ tới và thêm cả 2 file:
         - HugoAI.exe (trong thư mục giải nén HugoAI)
-        - TslGame.exe (file chạy PUBG tại ...\Steam\steamapps\common\PUBG\TslGame\Binaries\Win64\TslGame.exe)
+        - File chạy chính của game (nằm trong thư mục Binaries\Win64 của game)
      3. Chọn từng ứng dụng vừa thêm, kéo xuống phần Driver Settings bên dưới và chỉnh:
         - Power Management Mode: chọn Prefer Maximum Performance (quan trọng nhất - giữ xung GPU tối đa)
         - CUDA - GPUs: chọn All (hoặc tích chọn trực tiếp Card rời NVIDIA GeForce RTX/GTX của bạn)
@@ -79,9 +79,9 @@ BƯỚC 8: TỐI ƯU NVIDIA APP & WINDOWS GRAPHICS CHO HUGOAI VÀ PUBG (THAY NVI
         - Texture Filtering - Quality: chọn High Performance (tối ưu FPS) hoặc High Quality (tối ưu độ nét)
      (Mẹo thêm: Vào System -> Performance ở thanh bên trái -> kéo thanh Power Maximum (%) lên mức cao nhất).
 
-   * Bước 8.2 - Ép Windows ưu tiên tối đa tài nguyên GPU cho HugoAI & PUBG:
+   * Bước 8.2 - Ép Windows ưu tiên tối đa tài nguyên GPU cho HugoAI & Game:
      1. Nhấn Win + I mở Settings -> System -> Display -> Graphics.
-     2. Bấm Add desktop app -> lần lượt chọn thêm cả 2 file HugoAI.exe và TslGame.exe (PUBG).
+     2. Bấm Add desktop app -> lần lượt chọn thêm cả 2 file HugoAI.exe và file chạy chính của game.
      3. Bấm mũi tên mở rộng từng ứng dụng -> ở dòng GPU preference, chọn High Performance (NVIDIA GeForce...).
 
 --------------------------------------------------------------------------------
