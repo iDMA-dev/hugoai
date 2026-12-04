@@ -6,7 +6,7 @@
 
 ## [v6.4.2] - 2026-12-02
 ### 1. Tối Ưu Toàn Diện FPS, CPU, RAM & Mượt Game Tuyệt Đối (Zero Stutter)
-- **Khôi phục toàn vẹn hiệu năng GPU & Direct Flip (MPO) trong game:** Dừng hoàn toàn vòng xoay nền WPF khi đã mở app xong (loại bỏ tiêu thụ 60Hz GPU ngầm) và thu gọn cửa sổ vòng FOV bám sát đúng kích thước vòng thay vì chiếm toàn màn hình, giúp Windows DWM giữ nguyên chế độ tối ưu khung hình cho PUBG.
+- **Khôi phục toàn vẹn hiệu năng GPU & Direct Flip (MPO) trong game:** Dừng hoàn toàn vòng xoay nền WPF khi đã mở app xong (loại bỏ tiêu thụ 60Hz GPU ngầm) và thu gọn cửa sổ vòng FOV bám sát đúng kích thước vòng thay vì chiếm toàn màn hình, giúp Windows DWM giữ nguyên chế độ tối ưu khung hình cho game.
 - **Tối ưu CPU & RAM cho bộ máy Recoil Engine & AI Aim:**
   - Chuyển bộ định thời ghim tâm từ vòng lặp chiếm CPU sang **Win32 High-Resolution Waitable Timer** (`0%` CPU spin), tắt OpenCL ảo & giới hạn đúng 1 luồng OpenCV (tiết kiệm ngay `100 - 250 MB` RAM/VRAM và triệt tiêu nghẽn luồng khi quét Balo/tư thế).
   - Khắc phục rò rỉ tài nguyên DXGI COM, bỏ bộ đệm thừa, giảm tần suất cập nhật lớp phủ xuống mức mượt tối ưu (`<= 30Hz`), thay thế quét tiến trình nặng bằng `CreateToolhelp32Snapshot` nhẹ gấp nhiều lần và bỏ qua xung chuột `(0, 0)` không cần thiết.
