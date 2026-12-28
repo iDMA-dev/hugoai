@@ -1,14 +1,19 @@
 ﻿--------------------------------------------------------------------------------
  HUGO AI SUITE - NHẬT KÝ CẬP NHẬT (CHANGELOG)
- Phiên bản: v6.4.5
+ Phiên bản: v6.4.6
  DEV by Hugo (telegram: @Hugo997911)
 --------------------------------------------------------------------------------
 
-## [v6.4.5] - 2026-12-04
-### 1. Hiển Thị Phiên Bản & Cập Nhật Tự Động Ngay Tại Bảng Nhập Key
-- **Hiển thị Version (`v6.4.5`) ngay trên bảng kích hoạt Key:** Góc trên bên phải bảng nhập Key nay hiển thị rõ phiên bản đang chạy giúp hỗ trợ kiểm tra nhanh qua ảnh chụp màn hình; bấm trực tiếp vào badge phiên bản để kiểm tra bản cập nhật mới bất cứ lúc nào.
-- **Nút CẬP NHẬT ngay tại màn hình nhập Key (`LicenseWindow`):** Tự động xuất hiện nút **`CAP NHAT V...`** / **`CAP NHAT BAT BUOC V...`** khi có phiên bản mới (tải, xác minh chữ ký **Authenticode + RSA-2048** và cập nhật tại chỗ ngay cả khi chưa kích hoạt Key thành công hoặc máy chủ Worker thay đổi nhờ cơ chế dự phòng xác minh trực tiếp từ GitHub Releases).
-- **Tăng cường bảo mật & độ ổn định khi cập nhật:** Siết chặt allowlist HTTPS GitHub chính thức cho liên kết tải dự phòng, chống path traversal khi nạp model AI, đồng bộ chính sách cập nhật theo thời gian thực giữa cửa sổ chính và bảng nhập Key, và làm sạch tài liệu hướng dẫn người dùng gọn gàng, trung lập.
+## [v6.4.6] - 2026-12-28
+### 1. Nâng Cấp Auto-Loot Chống Cướp Cò / Dư Bắn & Quét Trang Bị Nhanh
+- **Chuyển Auto-Loot sang thuần phần mềm ổn định (`mouse_event` + `SendInput`):** Giữ kết nối USB chuyên biệt cho Ghim Tâm (Recoil) và tối ưu luồng Auto-Loot phản hồi tức thì, không trễ nhả phím.
+- **Thích ứng cả Borderless lẫn Fullscreen & chống dư bắn:** Tự động thích ứng khi game dùng con trỏ phần mềm (không đứng im sau khi mở balo), cân bằng tuyệt đối cặp `LEFTDOWN`/`LEFTUP`, xả hàng đợi `140ms` trước khi đóng balo, thêm cooldown `0.35s` chống lặp, hỗ trợ hủy tức thì bằng `ESC` / `RMB` / `M` / bấm lại phím Auto-Loot và tự quét nhanh 1 khung hình trang bị ngay trước khi đóng balo.
+### 2. Tối Ưu Hiệu Năng AI Aim, Capture & Dọn Mã Thừa
+- **Tăng tốc xử lý ảnh bằng SIMD (`AVX2` / `SSSE3`):** Viết lại lõi chuyển đổi ảnh `BGRA -> NCHW` dùng chung cho cả DXGI và GDI+, đồng thời lọc kết quả ONNX trực tiếp trên `Span` kết hợp `Vector256`/`Vector128` giúp loại bỏ cấp phát bộ nhớ thừa trên đường CUDA.
+- **Snapshot cấu hình theo khung hình & tinh gọn gói cài đặt:** Chụp cấu hình 1 lần mỗi khung hình (`CaptureFrameSnapshot`), gỡ bỏ các module/tệp mẫu cũ và gói NuGet không sử dụng (`Supercluster.KDTree`, `Vortice.Direct3D12`, v.v.) giúp ứng dụng nhẹ và mượt hơn.
+### 3. Gia Cố Bộ Khóa Giao Diện (`UiGate`) & Tự Đồng Bộ Độ Phân Giải
+- **Gia cố `UiGate` hai đầu C# và Python:** Đồng bộ trạng thái kéo thả giao diện (`ui_drag`), ngưỡng ổn định `50ms` sau khi ẩn con trỏ và chặn kéo tâm khi vừa chuyển cảnh menu.
+- **Tự đồng bộ độ phân giải khi quét thủ công:** Tự nạp lại cấu hình ROI khi bấm `F5` hoặc nút quét thử trên giao diện trước khi hiển thị cảnh báo chưa hỗ trợ độ phân giải.
 
 --------------------------------------------------------------------------------
  DEV by Hugo (telegram: @Hugo997911)
