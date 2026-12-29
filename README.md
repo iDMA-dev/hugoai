@@ -54,7 +54,7 @@
 ### 4.1. Ngôn Ngữ Game & Chế Độ Màn Hình
 - **Ngôn ngữ trong game (Language):** Chuyển sang **TIẾNG ANH (ENGLISH)** (`Settings -> Gameplay -> Language -> Language Selection -> English`).
 - **Chế độ hiển thị (Display Mode):** Chọn **Borderless** (Không viền) hoặc **Windowed** (Cửa sổ). **Tuyệt đối không dùng Fullscreen.**
-- **Độ phân giải hỗ trợ Auto-Scan Vision AI:** **Full HD (`1920x1080`)** và **2K QHD (`2560x1440`)** (tự tương thích Windows DPI Scaling `100% - 150%`). Với các độ phân giải khác, **AI Aim**, **Tâm Ảo** và **Ghim tâm thủ công** vẫn hoạt động bình thường; bạn có thể bấm nút **`GUI HO TRO`** ngay trên App hoặc nhắn `@Hugo997911` để yêu cầu bổ sung.
+- **Độ phân giải hỗ trợ Auto-Scan Vision AI:** **Full HD (`1920x1080`)** và **2K QHD (`2560x1440`)** (tự tương thích mọi mức phóng to Windows Scale). Với các độ phân giải khác, **AI Aim**, **Tâm Ảo** và **Ghim tâm thủ công** vẫn hoạt động bình thường; bạn có thể bấm nút **`GUI HO TRO`** ngay trên App hoặc nhắn `@Hugo997911` để yêu cầu bổ sung.
 
 ### 4.2. Bảng Thông Số Chuột Chuẩn Trong Game (`Settings -> Controls -> Main`)
 
