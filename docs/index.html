@@ -60,7 +60,14 @@
       padding: 2px 7px;
       border-radius: 6px;
       border: 1px solid rgba(245, 158, 11, 0.18);
+      white-space: nowrap;
+      display: inline-block;
+      line-height: 1.35;
     }
+    h1, h2, h3, .section-head p, .cta-banner p { text-wrap: balance; }
+    p, .faq-body { text-wrap: pretty; }
+    #gpu td:nth-child(2), #gpu td:nth-child(3) { white-space: nowrap; }
+    .sens-bar strong { white-space: nowrap; }
 
     .container {
       width: min(1160px, 100% - 36px);
@@ -123,6 +130,7 @@
       font-size: 0.92rem;
       color: var(--muted);
     }
+    .nav-links a { white-space: nowrap; }
     .nav-links a:hover { color: var(--gold-hi); transition: color 0.18s; }
     .nav-actions { display: flex; align-items: center; gap: 10px; }
     .menu-btn {
@@ -152,7 +160,7 @@
       align-items: center;
       justify-content: center;
       gap: 9px;
-      padding: 12px 22px;
+      padding: 12px 18px;
       border-radius: 11px;
       font-weight: 700;
       font-size: 0.94rem;
@@ -217,8 +225,8 @@
       50% { opacity: 0.55; transform: scale(0.85); }
     }
     h1 {
-      font-size: clamp(2.15rem, 4.2vw, 3.45rem);
-      line-height: 1.12;
+      font-size: clamp(2.0rem, 3.5vw, 3.0rem);
+      line-height: 1.14;
       font-weight: 800;
       letter-spacing: -0.025em;
       margin-bottom: 18px;
@@ -727,9 +735,9 @@
       <div class="container hero-grid">
         <div>
           <div class="badge"><span class="dot-live"></span> Official Release <span class="js-ver">v6.4.6</span> &bull; Phần cứng USB độc lập &bull; 0% can thiệp bộ nhớ</div>
-          <h1>Đỉnh cao <span class="grad-text">AI Aim &amp; Auto Recoil</span> cách ly phần cứng cho Game FPS</h1>
+          <h1>Đỉnh cao <span class="grad-text">AI Aim &amp; Auto Recoil</span> cách ly phần cứng cho Game&nbsp;FPS</h1>
           <p class="hero-lead">
-            Điều khiển chuột 100% qua thiết bị <strong>Hugo Device USB</strong> độc lập kết hợp tăng tốc <strong>NVIDIA CUDA / DirectML</strong> và nhận diện Vision AI thời gian thực. Mượt mà, chính xác từng pixel, không can thiệp bộ nhớ game.
+            Điều khiển chuột 100% qua <strong>Hugo Device USB</strong> độc lập, tăng tốc <strong>NVIDIA CUDA / DirectML</strong> và nhận diện Vision AI thời gian thực. Mượt mà, chính xác từng pixel, 0% chạm bộ nhớ game.
           </p>
           <div class="hero-cta">
             <a class="btn btn-primary js-dl-zip" href="https://github.com/iDMA-dev/hugoai/releases/download/V6.4.6/HugoAI_v6.4.6.zip">
@@ -854,8 +862,8 @@
             <div class="icon-box">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg>
             </div>
-            <h3>Tâm Ảo Thông Minh (Virtual Crosshair)</h3>
-            <p>6 kiểu tâm chuẩn FPS, chỉnh kích thước <code>2&ndash;40px</code>, dịch vị trí <code>Off X/Y</code> từng pixel, 5 màu chống chói. Tự ẩn <code>0ms</code> khi mở balo, nhắm (HOLD/CLICK), bắn và tàng hình 100% trước OBS.</p>
+            <h3>Tâm Ảo Thông Minh</h3>
+            <p>Virtual Crosshair với 6 kiểu tâm chuẩn FPS, chỉnh kích thước <code>2&ndash;40px</code>, dịch <code>Off X/Y</code> từng pixel, 5 màu chống chói. Tự ẩn <code>0ms</code> khi mở balo, nhắm (HOLD/CLICK), bắn và ẩn 100% trước OBS.</p>
           </article>
           <article class="card reveal">
             <div class="icon-box">
@@ -940,7 +948,7 @@
         <div class="section-head reveal">
           <span class="kicker">Bắt đầu trong 2 phút</span>
           <h2>4 bước cài đặt chuẩn</h2>
-          <p>Zero Dependency &mdash; đã đóng gói sẵn toàn bộ thư viện .NET 8 và lõi AI/Vision, giải nén là chạy ngay.</p>
+          <p>Zero Dependency &mdash; đóng gói sẵn .NET 8 và lõi AI/Vision, giải nén là chạy.</p>
         </div>
         <div class="steps-grid">
           <div class="step-card reveal">
@@ -956,7 +964,7 @@
           <div class="step-card reveal">
             <span class="step-num">BƯỚC 03</span>
             <h3>Cắm USB &amp; kích hoạt</h3>
-            <p>Cắm thiết bị <strong>Hugo Device</strong> vào cổng USB, mở <code>HugoAI.exe</code> và dán Online Key (<code>HGCB</code> / <code>HGMC</code> / <code>HGAI</code>).</p>
+            <p>Cắm thiết bị <strong>Hugo Device</strong> vào cổng USB, mở <code>HugoAI.exe</code> và dán mã Key <code>HGCB</code>, <code>HGMC</code> hoặc <code>HGAI</code>.</p>
           </div>
           <div class="step-card reveal">
             <span class="step-num">BƯỚC 04</span>
@@ -965,7 +973,7 @@
           </div>
         </div>
         <div class="sens-bar reveal">
-          <strong>Thông số chuột chuẩn trong game (Bắt buộc):</strong>
+          <strong>Chuẩn in-game:</strong>
           <div class="sens-chips">
             <span class="sens-chip">General: 30</span>
             <span class="sens-chip">Aim: 30</span>
@@ -1028,10 +1036,10 @@
                 <td>Giảm độ trễ bám mục tiêu ~35%</td>
               </tr>
               <tr>
-                <td class="hl-col">NVIDIA RTX 8GB&ndash;24GB+ (3070, 4060/4070, 50-series)</td>
+                <td class="hl-col">NVIDIA RTX 8&ndash;24GB+ (3070, 4060/4070, 50&#8209;series)</td>
                 <td class="hl-col"><span class="yes">NVIDIA CUDA Boost</span></td>
                 <td class="hl-col"><code>105&ndash;120 FPS</code></td>
-                <td class="hl-col">1.4&ndash;2.2 ms/frame, bám cực dính trên 144&ndash;240Hz</td>
+                <td class="hl-col">1.4&ndash;2.2 ms/frame, bám cực dính trên <span style="white-space:nowrap">144&ndash;240Hz</span></td>
               </tr>
             </tbody>
           </table>
