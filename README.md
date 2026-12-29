@@ -1,6 +1,18 @@
-# Hugo AI Suite v6.4.6 - Hướng Dẫn Cài Đặt & Sử Dụng Từng Bước (Step-by-Step Guide)
-> **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)  
-> **Chuyên mục:** AI AIM, Auto Recoil & Hỗ Trợ Game FPS Chuyên Nghiệp
+<div align="center">
+
+# 🎯 Hugo AI Suite v6.4.6
+**Hệ thống AI Aim, Auto Recoil & Hỗ Trợ Game FPS — Cách Ly Phần Cứng USB Độc Lập**
+
+[![Version](https://img.shields.io/badge/Version-v6.4.6-F59E0B?style=for-the-badge)](https://github.com/iDMA-dev/hugoai/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0EA5E9?style=for-the-badge)](#)
+[![Hardware](https://img.shields.io/badge/USB-Hugo%20Device%20Isolated-10B981?style=for-the-badge)](#)
+[![Security](https://img.shields.io/badge/Signed-RSA--2048%20%2B%20Authenticode-6366F1?style=for-the-badge)](#)
+
+[**🌐 Mở Trang Giới Thiệu (Landing Page)**](https://idma-dev.github.io/hugoai/) &nbsp;&bull;&nbsp; [**⬇️ Tải HugoAI_v6.4.6.zip**](https://github.com/iDMA-dev/hugoai/releases/download/V6.4.6/HugoAI_v6.4.6.zip) &nbsp;&bull;&nbsp; [**💬 Telegram @Hugo997911**](https://t.me/Hugo997911) &nbsp;&bull;&nbsp; [**🔄 Xem bản Basic**](https://idma-dev.github.io/hugoaibasic/)
+
+> **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)
+
+</div>
 
 ---
 
