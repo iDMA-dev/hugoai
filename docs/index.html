@@ -681,6 +681,17 @@
       .menu-btn { display: inline-flex; }
     }
     @media (max-width: 620px) {
+      .container { width: min(1160px, 100% - 28px); }
+      .nav-inner { height: 62px; gap: 8px; }
+      .brand { gap: 8px; font-size: 0.92rem; min-width: 0; }
+      .brand-icon { width: 32px; height: 32px; flex-shrink: 0; }
+      .nav-actions { gap: 6px; flex-shrink: 0; }
+      .nav-actions .btn-sm { padding: 7px 10px; font-size: 0.8rem; }
+      .menu-btn { width: 36px; height: 36px; flex-shrink: 0; }
+      .viewport { height: auto; min-height: 284px; padding: 40px 12px 76px; }
+      .fov-ring { width: 132px; height: 132px; }
+      .fov-label { bottom: -22px; font-size: 0.65rem; }
+      .hud-chip { left: 10px; right: 10px; bottom: 10px; padding: 7px 10px; font-size: 0.68rem; }
       .grid-3, .steps-grid { grid-template-columns: 1fr; }
       .stats { grid-template-columns: repeat(2, 1fr); }
       .hero { padding-top: 40px; }
